@@ -259,6 +259,19 @@
     "accentColor": "#00b4db",
     "accentActive": "linear-gradient(135deg, #f0f9ff, #e0f2fe)"
   },
+  "jouhou2": {
+    "title": "情報処理2 1年10月テスト対策",
+    "heading": "情報処理2 1年10月テスト対策",
+    "genreMajor": "gakkou",
+    "genreMinor": null,
+    "description": "高校「情報処理」1年10月テストの対策。ソフトウェア、ファイルと拡張子、情報通信ネットワーク（LAN・WAN・IPアドレス・DNS）、Webページと電子メール、情報セキュリティの脅威と対策（認証まで）を、教科書の見出し語句から出題",
+    "icon": "🖥️",
+    "bgColor": "#16213e",
+    "bgGradient": "linear-gradient(135deg, #16213e 0%, #0f3460 50%, #533483 100%)",
+    "topGradient": "linear-gradient(90deg, #00d2ff, #3a7bd5, #9d50bb, #e94560)",
+    "accentColor": "#7c4dff",
+    "accentActive": "linear-gradient(135deg, #f5f3ff, #ede9fe)"
+  },
   "shouwa": {
     "title": "昭和レトロ雑学",
     "heading": "昭和レトロ雑学",
