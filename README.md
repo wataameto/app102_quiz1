@@ -6,6 +6,8 @@
 - bokinyu: 簿記超入門レベル
 - devops: AWS認定DevOpsエンジニア(DOP-C02)
 - koukyou1: 公共1（高校向け）
+- koukyou2: 公共2 高校１年２学期中間考査対策
+- koukyou3: 公共3 高校１年２学期期末考査対策
 - jouhou1: 情報処理1 練習問題
 - itpass: （IPA）ITパスポート試験
 - itpassjr: ITパスポートJr（やさしい版）
@@ -27,7 +29,7 @@
 
 ## 主なファイル
 - docs/index.html: メインメニュー、認証判定、クイズ選択。
-- docs/{quiz}/index.html: 各クイズページ。HTML骨格のみで、見た目・挙動は docs/shared/ を読み込む（21ファイルは同一内容で同期）。
+- docs/{quiz}/index.html: 各クイズページ。HTML骨格のみで、見た目・挙動は docs/shared/ を読み込む。
 - docs/shared/quiz-app.css: 全クイズページ共通のスタイル。
 - docs/shared/quiz-app.js: 全クイズページ共通のロジック（パート/レッスン表示、採点、全クリア・周回、Firebase連携）。
 - docs/config.json: クイズごとの表示名、色、説明。

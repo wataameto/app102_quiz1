@@ -220,6 +220,19 @@
     "accentColor": "#667eea",
     "accentActive": "linear-gradient(135deg, #eef2ff, #e0e7ff)"
   },
+  "koukyou3": {
+    "title": "公共3 高校１年２学期期末考査対策",
+    "heading": "公共3 高校１年２学期期末考査対策",
+    "genreMajor": "gakkou",
+    "genreMinor": null,
+    "description": "高校「公共」2学期期末考査のテスト対策。消費者の権利と責任、国民の司法参加、選挙、世論の形成と政治参加を扱う",
+    "icon": "🗳️",
+    "bgColor": "#1a1a2e",
+    "bgGradient": "linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%)",
+    "topGradient": "linear-gradient(90deg, #11998e, #38ef7d, #667eea, #f093fb)",
+    "accentColor": "#11998e",
+    "accentActive": "linear-gradient(135deg, #ecfdf5, #d1fae5)"
+  },
   "bizkiso1": {
     "title": "ビジネス基礎1 高校１年２学期中間考査対策",
     "heading": "ビジネス基礎1 高校１年２学期中間考査対策",
