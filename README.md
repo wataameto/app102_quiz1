@@ -8,6 +8,8 @@
 - koukyou1: 公共1（高校向け）
 - koukyou2: 公共2 高校１年２学期中間考査対策
 - koukyou3: 公共3 高校１年２学期期末考査対策
+- bizkiso1: ビジネス基礎1 高校１年２学期中間考査対策
+- bizkiso2: ビジネス基礎2 高校１年２学期期末考査対策
 - jouhou1: 情報処理1 練習問題
 - itpass: （IPA）ITパスポート試験
 - itpassjr: ITパスポートJr（やさしい版）

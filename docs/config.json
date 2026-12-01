@@ -246,6 +246,19 @@
     "accentColor": "#f26419",
     "accentActive": "linear-gradient(135deg, #fff7ed, #ffedd5)"
   },
+  "bizkiso2": {
+    "title": "ビジネス基礎2 高校１年２学期期末考査対策",
+    "heading": "ビジネス基礎2 高校１年２学期期末考査対策",
+    "genreMajor": "gakkou",
+    "genreMinor": null,
+    "description": "高校「ビジネス基礎」2学期期末考査対策。企業の形態と組織・経営、マーケティング、資金と税、雇用と労働を扱う",
+    "icon": "💼",
+    "bgColor": "#1f2933",
+    "bgGradient": "linear-gradient(135deg, #1f2933 0%, #2f4858 50%, #33658a 100%)",
+    "topGradient": "linear-gradient(90deg, #f6ae2d, #f26419, #86bbd8, #33658a)",
+    "accentColor": "#f26419",
+    "accentActive": "linear-gradient(135deg, #fff7ed, #ffedd5)"
+  },
   "boki2": {
     "title": "簿記2 高校１年２学期中間考査対策",
     "heading": "簿記2 高校１年２学期中間考査対策",
