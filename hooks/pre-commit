@@ -5,6 +5,6 @@
 node scripts/update-build-time.js
 
 # Add updated build-info.json, generated quiz-meta.json, and the version-bumped quiz index.html files to the commit
-git add docs/build-info.json docs/quiz-meta.json docs/*/index.html
+git add docs/build-info.json docs/quiz-meta.json docs/index.html docs/*/index.html
 
 exit 0

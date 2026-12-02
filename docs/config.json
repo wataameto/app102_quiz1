@@ -401,5 +401,31 @@
     "topGradient": "linear-gradient(90deg, #4facfe, #00f2fe, #43e97b, #38f9d7)",
     "accentColor": "#4facfe",
     "accentActive": "linear-gradient(135deg, #eff9ff, #e0f4ff)"
+  },
+  "gengobunka": {
+    "title": "言語文化 伊勢物語「東下り」",
+    "heading": "言語文化 伊勢物語「東下り」",
+    "genreMajor": "gakkou",
+    "genreMinor": null,
+    "description": "高校「言語文化」の授業プリントをもとに、伊勢物語「東下り」の現代語訳、語句、地名、和歌の表現と旅人の心情を学ぶ",
+    "icon": "📜",
+    "bgColor": "#172033",
+    "bgGradient": "linear-gradient(135deg, #172033 0%, #334155 55%, #475569 100%)",
+    "topGradient": "linear-gradient(90deg, #c084fc, #818cf8, #38bdf8)",
+    "accentColor": "#818cf8",
+    "accentActive": "linear-gradient(135deg, #f5f3ff, #e0e7ff)"
+  },
+  "hoken": {
+    "title": "保健 がんと喫煙・健康",
+    "heading": "保健 がんと喫煙・健康",
+    "genreMajor": "gakkou",
+    "genreMinor": null,
+    "description": "授業プリントをもとに、がんの種類と特徴を重点的に学ぶ。がんの原因・予防・検診・治療、喫煙と受動喫煙の健康影響も収録",
+    "icon": "🩺",
+    "bgColor": "#102a2a",
+    "bgGradient": "linear-gradient(135deg, #102a2a 0%, #145c59 55%, #1c7c74 100%)",
+    "topGradient": "linear-gradient(90deg, #34d399, #2dd4bf, #60a5fa)",
+    "accentColor": "#14b8a6",
+    "accentActive": "linear-gradient(135deg, #ecfdf5, #ccfbf1)"
   }
 }
