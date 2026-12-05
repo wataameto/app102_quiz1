@@ -1057,6 +1057,19 @@
       }
     }
   },
+  "lifevision": {
+    "parts": 1,
+    "sets": 4,
+    "total": 84,
+    "setCounts": {
+      "1": {
+        "1": 33,
+        "2": 27,
+        "3": 12,
+        "4": 12
+      }
+    }
+  },
   "sample": {
     "parts": 2,
     "sets": 4,

@@ -427,5 +427,18 @@
     "topGradient": "linear-gradient(90deg, #34d399, #2dd4bf, #60a5fa)",
     "accentColor": "#14b8a6",
     "accentActive": "linear-gradient(135deg, #ecfdf5, #ccfbf1)"
+  },
+  "lifevision": {
+    "title": "ライフビジョン1 2学期考査対策",
+    "heading": "ライフビジョン1 2学期考査対策",
+    "genreMajor": "gakkou",
+    "genreMinor": null,
+    "description": "授業プリントのビジネス文書、席次のマナー、郵便物、月の異名を、穴埋めと席次図の問題で学ぶ",
+    "icon": "💼",
+    "bgColor": "#20213b",
+    "bgGradient": "linear-gradient(135deg, #20213b 0%, #3c3d67 55%, #6556a6 100%)",
+    "topGradient": "linear-gradient(90deg, #f6bd60, #f28482, #84a59d)",
+    "accentColor": "#6c63b5",
+    "accentActive": "linear-gradient(135deg, #f1efff, #e5e1ff)"
   }
 }
