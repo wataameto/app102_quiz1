@@ -286,12 +286,25 @@
     "accentActive": "linear-gradient(135deg, #f0f9ff, #e0f2fe)"
   },
   "jouhou2": {
-    "title": "情報処理2 1年10月テスト対策",
-    "heading": "情報処理2 1年10月テスト対策",
+    "title": "情報処理2 2026年10月テスト対策",
+    "heading": "情報処理2 2026年10月テスト対策",
     "genreMajor": "gakkou",
     "genreMinor": null,
-    "description": "高校「情報処理」1年10月テストの対策。ソフトウェア、ファイルと拡張子、情報通信ネットワーク（LAN・WAN・IPアドレス・DNS）、Webページと電子メール、情報セキュリティの脅威と対策（認証まで）を、教科書の見出し語句から出題",
+    "description": "高校「情報処理」2026年10月テストの対策。ソフトウェア、ファイルと拡張子、情報通信ネットワーク、Webページと電子メール、情報セキュリティの基礎を出題。",
     "icon": "🖥️",
+    "bgColor": "#16213e",
+    "bgGradient": "linear-gradient(135deg, #16213e 0%, #0f3460 50%, #533483 100%)",
+    "topGradient": "linear-gradient(90deg, #00d2ff, #3a7bd5, #9d50bb, #e94560)",
+    "accentColor": "#7c4dff",
+    "accentActive": "linear-gradient(135deg, #f5f3ff, #ede9fe)"
+  },
+  "jouhou3": {
+    "title": "情報処理3 2026年12月テスト対策",
+    "heading": "情報処理3 2026年12月テスト対策",
+    "genreMajor": "gakkou",
+    "genreMinor": null,
+    "description": "高校「情報処理」2026年12月テスト対策。配布画像で赤丸・赤線・赤字の印が付いた統計とグラフ、調査、問題解決、アルゴリズム、暗号化の要点に限定して出題。",
+    "icon": "📊",
     "bgColor": "#16213e",
     "bgGradient": "linear-gradient(135deg, #16213e 0%, #0f3460 50%, #533483 100%)",
     "topGradient": "linear-gradient(90deg, #00d2ff, #3a7bd5, #9d50bb, #e94560)",
